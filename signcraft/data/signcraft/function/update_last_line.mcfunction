@@ -1,0 +1,11 @@
+execute as @e[type=minecraft:armor_stand,tag=y3x0,limit=1] run function signcraft:update/y3x0_screen
+execute as @e[type=minecraft:armor_stand,tag=y3x1,limit=1] run function signcraft:update/y3x1_screen
+execute as @e[type=minecraft:armor_stand,tag=y3x2,limit=1] run function signcraft:update/y3x2_screen
+execute as @e[type=minecraft:armor_stand,tag=y3x3,limit=1] run function signcraft:update/y3x3_screen
+execute as @e[type=minecraft:armor_stand,tag=y3x4,limit=1] run function signcraft:update/y3x4_screen
+execute as @e[type=minecraft:armor_stand,tag=y3x5,limit=1] run function signcraft:update/y3x5_screen
+execute as @e[type=minecraft:armor_stand,tag=y3x6,limit=1] run function signcraft:update/y3x6_screen
+execute as @e[type=minecraft:armor_stand,tag=y3x7,limit=1] run function signcraft:update/y3x7_screen
+execute as @e[type=minecraft:armor_stand,tag=y3x8,limit=1] run function signcraft:update/y3x8_screen
+execute as @e[type=minecraft:armor_stand,tag=y3x9,limit=1] run function signcraft:update/y3x9_screen
+execute as @e[type=minecraft:armor_stand,tag=y3x10,limit=1] run function signcraft:update/y3x10_screen
